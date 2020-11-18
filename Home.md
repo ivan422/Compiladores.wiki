@@ -17,3 +17,4 @@ Del lado semántico: Este chequeo semántico se encarga de que los tipos que int
 Cabe mencionar que para la elaboración de esta actividad se llevo de igual forma la elaboración de una interfaz gráfica que muestra el comportamiento del compilador
 
 
+
