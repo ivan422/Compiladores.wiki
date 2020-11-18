@@ -7,13 +7,13 @@ Las palabras clave identificadores, operadores, constantes numéricas, signos de
 
 Del lado semántico: Este chequeo semántico se encarga de que los tipos que intervienen en las expresiones sean compatibles o que los parámetros reales de una función sean coherentes con los parámetros formales
 
-   >Funciones principales
-   >Identificar cada tipo de instrucción y sus componentes
-   >Completar la Tabla de Símbolos
-   >Realizar distintas comprobaciones y validaciones:
-   >Comprobaciones de tipos.
-   >Comprobaciones del flujo de control.
-   >Comprobaciones de unicidad.
+   Funciones principales
+   Identificar cada tipo de instrucción y sus componentes
+   Completar la Tabla de Símbolos
+   Realizar distintas comprobaciones y validaciones:
+   Comprobaciones de tipos.
+   Comprobaciones del flujo de control.
+   Comprobaciones de unicidad.
 Cabe mencionar que para la elaboración de esta actividad se llevo de igual forma la elaboración de una interfaz gráfica que muestra el comportamiento del compilador
 
 
