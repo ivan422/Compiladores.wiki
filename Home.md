@@ -1,19 +1,19 @@
 ## ANALIZADOR LÉXICO Y SEMÁNTICO
 
-### # # Este proyecto consiste en un analizador léxico y semántico. Como podemos saber, este proyecto tuvo como finalidad la forma en como funciona un compilador, todas sus partes y como podemos realizar uno. Básicamente, la elaboración de este analizador léxico y semántico, en su parte léxico: 
-### # # tuvo la funcionalidad de Leer la secuencia de caracteres de izquierda a derecha del programa fuente y agrupa la secuencia de caracteres en unidades con significado propio (componentes léxicos o tokens)
-### # # Las palabras clave identificadores, operadores, constantes numéricas, signos de puntuación como separadores de sentencia, llaves, parestesias, etcétera. son diversas clasificaciones de componentes léxicos.
+Este proyecto consiste en un analizador léxico y semántico. Como podemos saber, este proyecto tuvo como finalidad la forma en como funciona un compilador, todas sus partes y como podemos realizar uno. Básicamente, la elaboración de este analizador léxico y semántico, en su parte léxico:
+ 
+tuvo la funcionalidad de Leer la secuencia de caracteres de izquierda a derecha del programa fuente y agrupa la secuencia de caracteres en unidades con significado propio (componentes léxicos o tokens)
+Las palabras clave identificadores, operadores, constantes numéricas, signos de puntuación como separadores de sentencia, llaves, parestesias, etcétera. son diversas clasificaciones de componentes léxicos.
 
-### # Del lado semántico: Este chequeo semántico se encarga de que los tipos que intervienen en las expresiones sean compatibles o que los parámetros reales de una función sean coherentes con los parámetros formales
+Del lado semántico: Este chequeo semántico se encarga de que los tipos que intervienen en las expresiones sean compatibles o que los parámetros reales de una función sean coherentes con los parámetros formales
 
-### # Funciones principales
-### # Identificar cada tipo de instrucción y sus componentes
-### # Completar la Tabla de Símbolos
-### # Realizar distintas comprobaciones y validaciones:
-### # Comprobaciones de tipos.
-### # Comprobaciones del flujo de control.
-### # Comprobaciones de unicidad.
-
-### # Cabe mencionar que para la elaboración de esta actividad se llevo de igual forma la elaboración de una interfaz gráfica que muestra el comportamiento del compilador
+   >Funciones principales
+   >Identificar cada tipo de instrucción y sus componentes
+   >Completar la Tabla de Símbolos
+   >Realizar distintas comprobaciones y validaciones:
+   >Comprobaciones de tipos.
+   >Comprobaciones del flujo de control.
+   >Comprobaciones de unicidad.
+Cabe mencionar que para la elaboración de esta actividad se llevo de igual forma la elaboración de una interfaz gráfica que muestra el comportamiento del compilador
 
 
